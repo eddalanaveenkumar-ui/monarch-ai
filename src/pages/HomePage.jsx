@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { Sparkles, BookOpen, Rocket, Bot, MessageSquare } from 'lucide-react';
-import { courses, stats, features, testimonials } from '../data/courses';
+import { courses, stats, features, testimonials } from '../data/courses.jsx';
 import './HomePage.css';
 
 export default function HomePage() {

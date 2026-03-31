@@ -4,7 +4,7 @@ import {
   Play, BookOpen, Headphones, Square, MessageCircle, 
   Copy, X, CheckCircle, XCircle, CheckSquare, Monitor, Loader2
 } from 'lucide-react';
-import { courses } from '../data/courses';
+import { courses } from '../data/courses.jsx';
 import tutorialContent from '../data/tutorials';
 import { streamAIResponse } from '../utils/ai';
 import './CoursePage.css';

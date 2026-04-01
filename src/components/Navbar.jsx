@@ -38,18 +38,22 @@ export default function Navbar() {
         <Link to="/" className="navbar-brand" id="navbar-brand">
           <div className="brand-icon">
             <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M8 22V14l4 4 4-6 4 6 4-4v8H8z" fill="url(#navCrown)" opacity="0.9"/>
-              <circle cx="8" cy="12" r="2" fill="#F59E0B"/>
-              <circle cx="16" cy="10" r="2.5" fill="#A855F7"/>
-              <circle cx="24" cy="12" r="2" fill="#EC4899"/>
               <defs>
-                <linearGradient id="navCrown" x1="8" y1="14" x2="24" y2="22">
-                  <stop stopColor="#A855F7"/><stop offset="0.5" stopColor="#F59E0B"/><stop offset="1" stopColor="#EC4899"/>
+                <linearGradient id="navMeanGrad" x1="8" y1="8" x2="24" y2="24">
+                  <stop stopColor="#C4501A"/>
+                  <stop offset="0.5" stopColor="#E8732A"/>
+                  <stop offset="1" stopColor="#F5B731"/>
                 </linearGradient>
+                <radialGradient id="navMeanGlow" cx="16" cy="16" r="8">
+                  <stop stopColor="#F5B731"/>
+                  <stop offset="1" stopColor="#E8732A" stopOpacity="0"/>
+                </radialGradient>
               </defs>
+              <circle cx="16" cy="16" r="10" fill="url(#navMeanGrad)" opacity="0.9"/>
+              <circle cx="16" cy="16" r="4" fill="url(#navMeanGlow)" opacity="0.8"/>
             </svg>
           </div>
-          <span className="brand-text">Monarch<span className="brand-ai">AI</span></span>
+          <span className="brand-text">Mean<span className="brand-ai">AI</span></span>
         </Link>
 
         <div className={`navbar-links ${mobileOpen ? 'open' : ''}`}>

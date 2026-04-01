@@ -6,7 +6,7 @@ import './HomePage.css';
 
 export default function HomePage() {
   const [typedText, setTypedText] = useState('');
-  const fullText = "Master Programming\nwith Monarch AI";
+  const fullText = "Master Programming\nwith Mean AI";
 
   useEffect(() => {
     let timeout;
@@ -81,18 +81,18 @@ export default function HomePage() {
           <div className="code-window glass">
             <div className="code-header">
               <div className="code-dots"><span></span><span></span><span></span></div>
-              <span className="code-filename">hello_monarch.py</span>
+              <span className="code-filename">hello_mean.py</span>
             </div>
-            <pre className="code-body"><code>{`# Welcome to Monarch AI
-class MonarchAI:
+            <pre className="code-body"><code>{`# Welcome to Mean AI
+class MeanAI:
     def __init__(self):
-        self.name = "Monarch AI"
+        self.name = "Mean AI"
         self.mission = "Make coding accessible"
     
     def greet(self, student):
         return f"Welcome {student}! Let's learn together"
 
-ai = MonarchAI()
+ai = MeanAI()
 print(ai.greet("Developer"))`}</code></pre>
           </div>
         </div>
@@ -132,7 +132,7 @@ print(ai.greet("Developer"))`}</code></pre>
         <div className="container">
           <div className="section-header">
             <span className="section-tag" style={{display: 'flex', alignItems: 'center', gap: '6px', justifyContent: 'center'}}><Rocket size={16} /> Features</span>
-            <h2 className="section-title">Why Learn with <span className="gradient-text-gold">Monarch AI</span>?</h2>
+            <h2 className="section-title">Why Learn with <span className="gradient-text-gold">Mean AI</span>?</h2>
             <p className="section-desc">We combine the best of interactive tutorials with cutting-edge AI to create the ultimate learning experience.</p>
           </div>
           <div className="features-grid">
@@ -154,7 +154,7 @@ print(ai.greet("Developer"))`}</code></pre>
             <div className="ai-text">
               <span className="section-tag" style={{display: 'flex', alignItems: 'center', gap: '6px'}}><Bot size={16} /> AI Assistant</span>
               <h2>Your Personal <span className="gradient-text">Coding Mentor</span></h2>
-              <p>Ask any programming question and get instant, detailed explanations with code examples. Monarch AI understands context and helps you learn, not just copy.</p>
+              <p>Ask any programming question and get instant, detailed explanations with code examples. Mean AI understands context and helps you learn, not just copy.</p>
               <ul className="ai-features-list">
                 <li><span className="check">✓</span> Instant code explanations</li>
                 <li><span className="check">✓</span> Debug your code</li>
@@ -175,9 +175,9 @@ print(ai.greet("Developer"))`}</code></pre>
                     <p>There are several ways to reverse a string in Python:</p>
                     <div className="msg-code">
                       <code>{`# Method 1: Slicing (Most Pythonic)
-text = "Monarch"
+text = "MeanAI"
 reversed_text = text[::-1]
-print(reversed_text)  # "hcranoM"
+print(reversed_text)  # "IAnaM"
 
 # Method 2: reversed() + join
 reversed_text = ''.join(reversed(text))`}</code>
@@ -220,7 +220,7 @@ reversed_text = ''.join(reversed(text))`}</code>
         <div className="container">
           <div className="cta-box">
             <h2>Ready to Start Your <span className="gradient-text">Coding Journey</span>?</h2>
-            <p>Join thousands of learners mastering programming with Monarch AI. Free to start, powerful to finish.</p>
+            <p>Join thousands of learners mastering programming with Mean AI. Free to start, powerful to finish.</p>
             <div className="cta-actions">
               <Link to="/tutorials" className="btn btn-primary btn-lg">Explore Tutorials</Link>
               <Link to="/ai-assistant" className="btn btn-secondary btn-lg">Talk to AI</Link>

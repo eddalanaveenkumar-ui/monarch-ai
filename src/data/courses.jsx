@@ -105,7 +105,7 @@ export const stats = [
 ];
 
 export const features = [
-  { icon: <BrainCircuit size={28} />, title: 'AI-Powered Learning', desc: 'Ask Monarch AI any coding question and get instant, accurate explanations with code examples.' },
+  { icon: <BrainCircuit size={28} />, title: 'AI-Powered Learning', desc: 'Ask Mean AI any coding question and get instant, accurate explanations with code examples.' },
   { icon: <Headphones size={28} />, title: 'Listen & Learn', desc: 'Audio sessions covering end-to-end concepts. Learn on-the-go with comprehensive topic walkthroughs.' },
   { icon: <Code2 size={28} />, title: 'Interactive Code Editor', desc: 'Write, run, and test code directly in your browser with our built-in code playground.' },
   { icon: <Activity size={28} />, title: 'Progress Tracking', desc: 'Track your learning journey with visual progress indicators and achievement badges.' },
@@ -114,7 +114,7 @@ export const features = [
 ];
 
 export const testimonials = [
-  { name: 'Sarah Chen', role: 'Software Engineer @ Google', text: 'Monarch AI transformed how I learn. The AI sessions are incredibly detailed and the interactive examples are game-changing.', avatar: 'SC' },
+  { name: 'Sarah Chen', role: 'Software Engineer @ Google', text: 'Mean AI transformed how I learn. The AI sessions are incredibly detailed and the interactive examples are game-changing.', avatar: 'SC' },
   { name: 'James Rodriguez', role: 'Full Stack Developer', text: 'Best programming tutorial platform I\'ve used. The AI assistant actually understands context and gives relevant help.', avatar: 'JR' },
   { name: 'Priya Sharma', role: 'Data Scientist', text: 'The Python and SQL tracks are phenomenal. Went from beginner to landing my dream job in 6 months.', avatar: 'PS' }
 ];

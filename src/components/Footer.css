@@ -58,8 +58,8 @@
 }
 
 .social-link:hover {
-  border-color: var(--monarch-purple);
-  color: var(--monarch-purple-light);
+  border-color: var(--mean-orange);
+  color: var(--mean-orange-light);
   background: var(--bg-glass-strong);
 }
 
@@ -85,7 +85,7 @@
 }
 
 .footer-col a:hover {
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
 }
 
 .footer-bottom {

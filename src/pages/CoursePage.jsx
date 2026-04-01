@@ -94,8 +94,8 @@ export default function CoursePage() {
     const keys = { gemini: localStorage.getItem('gemini_key'), openRouter: localStorage.getItem('open_router_key') };
     
     let prompt = mode === 'listen' 
-      ? `You are Monarch AI, an expert coding tutor. I clicked 'Audio Teach'. Teach me about "${currentTopic}" in ${course.title}. Output EXACTLY two markers: 'SPOKEN:' followed by your highly conversational conversational spoken audio script, then 'VISUAL:' followed by a very short concise bulleted cheat sheet for the screen.`
-      : `You are Monarch AI, an expert coding tutor. I clicked 'Read Full'. Teach me about "${currentTopic}" in ${course.title}. Write a comprehensive, step-by-step written tutorial with multiple code blocks and detailed markdown.`;
+      ? `You are Mean AI, an expert coding tutor. I clicked 'Audio Teach'. Teach me about "${currentTopic}" in ${course.title}. Output EXACTLY two markers: 'SPOKEN:' followed by your highly conversational conversational spoken audio script, then 'VISUAL:' followed by a very short concise bulleted cheat sheet for the screen.`
+      : `You are Mean AI, an expert coding tutor. I clicked 'Read Full'. Teach me about "${currentTopic}" in ${course.title}. Write a comprehensive, step-by-step written tutorial with multiple code blocks and detailed markdown.`;
     
     setAiTeachingLoading(false);
     
@@ -307,7 +307,7 @@ export default function CoursePage() {
                 </div>
                 
                 {selectedProblem && content.problems && (
-                  <div className="problem-desc" style={{padding: '12px', background: 'rgba(168,85,247,0.1)', borderRadius: 8, fontSize: '0.9rem', marginBottom: 16}}>
+                  <div className="problem-desc" style={{padding: '12px', background: 'rgba(232,115,42,0.1)', borderRadius: 8, fontSize: '0.9rem', marginBottom: 16}}>
                     <strong>Problem:</strong> {content.problems.find(p => p.id.toString() === selectedProblem)?.desc}
                   </div>
                 )}

@@ -82,7 +82,7 @@
 .sidebar-topic.active {
   color: var(--cc);
   border-left-color: var(--cc);
-  background: rgba(168, 85, 247, 0.05);
+  background: rgba(232, 115, 42, 0.05);
 }
 
 .sidebar-dot {
@@ -123,7 +123,7 @@
   text-decoration: none;
 }
 
-.course-breadcrumb a:hover { color: var(--monarch-purple-light); }
+.course-breadcrumb a:hover { color: var(--mean-orange-light); }
 
 .breadcrumb-current { color: var(--text-secondary); }
 
@@ -221,7 +221,7 @@
   font-family: var(--font-mono);
   font-size: 0.85rem;
   line-height: 1.7;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
   white-space: pre;
 }
 
@@ -274,7 +274,7 @@
   padding: 16px;
   font-family: var(--font-mono);
   font-size: 0.85rem;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
   resize: vertical;
   margin-bottom: 12px;
   line-height: 1.7;
@@ -317,7 +317,7 @@
 }
 
 .quiz-option:hover {
-  border-color: var(--monarch-purple);
+  border-color: var(--mean-orange);
   background: var(--bg-glass-strong);
 }
 
@@ -444,7 +444,7 @@
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   color: white;
   border-radius: 100px;
   margin-bottom: 20px;
@@ -469,7 +469,7 @@
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: var(--shadow-lg), var(--shadow-glow-purple);
+  box-shadow: var(--shadow-lg), var(--shadow-glow-orange);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -478,7 +478,7 @@
 
 .doubt-toggle-btn:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-xl), var(--shadow-glow-purple);
+  box-shadow: var(--shadow-xl), var(--shadow-glow-orange);
 }
 
 .doubt-chat-window {
@@ -532,7 +532,7 @@ body.light-mode .doubt-chat-window { background: white; }
 }
 
 .doubt-msg.user {
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   color: white;
   align-self: flex-end;
   border-bottom-right-radius: 4px;
@@ -570,10 +570,10 @@ body.light-mode .doubt-chat-window { background: white; }
   outline: none;
 }
 
-.doubt-input input:focus { border-color: var(--monarch-purple); }
+.doubt-input input:focus { border-color: var(--mean-orange); }
 
 .doubt-input button {
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   color: white;
   border: none;
   width: 36px;

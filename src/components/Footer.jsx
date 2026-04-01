@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <span className="brand-text">Monarch<span className="brand-ai">AI</span></span>
+              <span className="brand-text">Mean<span className="brand-ai">AI</span></span>
             </Link>
             <p className="footer-desc">Master programming with AI-powered interactive tutorials. Learn by doing, powered by intelligence.</p>
             <div className="footer-social">
@@ -48,8 +48,8 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} Monarch AI. All rights reserved.</p>
-          <p className="footer-tagline">Built with 💜 for developers worldwide</p>
+          <p>&copy; {new Date().getFullYear()} Mean AI. All rights reserved.</p>
+          <p className="footer-tagline">Built with 🔥 for developers worldwide</p>
         </div>
       </div>
     </footer>

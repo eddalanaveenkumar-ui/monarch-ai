@@ -162,16 +162,23 @@ export default function AIAssistant() {
             <div className="ai-welcome-glow"></div>
             <div className="ai-crown-icon">
               <svg viewBox="0 0 64 64" fill="none">
-                <path d="M16 42V26l8 8 8-12 8 12 8-8v16H16z" fill="url(#wCrown)" opacity="0.9"/>
-                <circle cx="16" cy="22" r="3" fill="#F59E0B"/>
-                <circle cx="32" cy="18" r="4" fill="#A855F7"/>
-                <circle cx="48" cy="22" r="3" fill="#EC4899"/>
-                <defs><linearGradient id="wCrown" x1="16" y1="26" x2="48" y2="42">
-                  <stop stopColor="#A855F7"/><stop offset="0.5" stopColor="#F59E0B"/><stop offset="1" stopColor="#EC4899"/>
-                </linearGradient></defs>
+                <defs>
+                  <linearGradient id="wMeanGrad" x1="12" y1="12" x2="52" y2="52">
+                    <stop stopColor="#C4501A"/>
+                    <stop offset="0.5" stopColor="#E8732A"/>
+                    <stop offset="1" stopColor="#F5B731"/>
+                  </linearGradient>
+                  <radialGradient id="wMeanGlow" cx="32" cy="32" r="12">
+                    <stop stopColor="#F5B731"/>
+                    <stop offset="1" stopColor="#E8732A" stopOpacity="0"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="32" cy="32" r="22" fill="url(#wMeanGrad)" opacity="0.9"/>
+                <circle cx="32" cy="32" r="8" fill="url(#wMeanGlow)" opacity="0.8"/>
+                <path d="M18 32c5-14 9-18 14-18s9 4 14 18c-5 14-9 18-14 18s-9-4-14-18z" fill="url(#wMeanGrad)" opacity="0.3"/>
               </svg>
             </div>
-            <h1>Ask <span className="gradient-text">Monarch AI</span></h1>
+            <h1>Ask <span className="gradient-text">Mean AI</span></h1>
             <p>Your AI-powered coding mentor. Connect Gemini or OpenRouter in settings, then ask any programming question.</p>
             <div className="ai-suggestions">
               {suggestions.map((s, i) => (
@@ -193,7 +200,7 @@ export default function AIAssistant() {
                   )}
                 </div>
                 <div className="ai-message-body">
-                  <div className="ai-message-role">{msg.role === 'user' ? 'You' : 'Monarch AI'}</div>
+                  <div className="ai-message-role">{msg.role === 'user' ? 'You' : 'Mean AI'}</div>
                   <div className="ai-message-content">{renderContent(msg.content)}</div>
                 </div>
               </div>
@@ -202,7 +209,7 @@ export default function AIAssistant() {
               <div className="ai-message ai">
                 <div className="ai-message-avatar"><div className="avatar-ai"><Bot size={20}/></div></div>
                 <div className="ai-message-body">
-                  <div className="ai-message-role">Monarch AI</div>
+                  <div className="ai-message-role">Mean AI</div>
                   <div className="ai-typing">
                     <span></span><span></span><span></span>
                   </div>
@@ -220,7 +227,7 @@ export default function AIAssistant() {
               value={input}
               onChange={e => setInput(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Ask Monarch AI..."
+              placeholder="Ask Mean AI..."
               rows={1}
               id="ai-input"
             />
@@ -228,7 +235,7 @@ export default function AIAssistant() {
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
             </button>
           </div>
-          <p className="ai-disclaimer">Monarch AI can make mistakes. Verify important information.</p>
+          <p className="ai-disclaimer">Mean AI can make mistakes. Verify important information.</p>
         </div>
       </div>
     </div>

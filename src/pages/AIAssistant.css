@@ -32,7 +32,7 @@
   position: absolute;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.15), transparent);
+  background: radial-gradient(circle, rgba(232, 115, 42, 0.15), transparent);
   border-radius: 50%;
   filter: blur(60px);
   pointer-events: none;
@@ -92,7 +92,7 @@
 }
 
 .suggestion-chip:hover {
-  border-color: var(--monarch-purple);
+  border-color: var(--mean-orange);
   background: var(--bg-glass-strong);
   transform: translateY(-2px);
   color: var(--text-primary);
@@ -120,7 +120,7 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -177,7 +177,7 @@
   padding: 2px 6px;
   border-radius: 4px;
   font-size: 0.85em;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
 }
 
 .ai-message-content li {
@@ -213,7 +213,7 @@
   font-family: var(--font-mono);
   font-size: 0.83rem;
   line-height: 1.7;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
   background: none;
   padding: 0;
   white-space: pre;
@@ -231,7 +231,7 @@
 .ai-typing span {
   width: 8px;
   height: 8px;
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   border-radius: 50%;
   animation: typingBounce 1.4s infinite ease-in-out both;
 }
@@ -326,7 +326,7 @@
 
 .ai-settings-toggle:hover {
   background: var(--bg-glass-strong);
-  border-color: var(--monarch-purple);
+  border-color: var(--mean-orange);
 }
 
 body.light-mode .ai-settings-toggle {
@@ -411,12 +411,12 @@ body.light-mode .settings-modal {
 }
 
 body.light-mode .settings-select, body.light-mode .settings-input {
-  background: #F8FAFC;
-  border-color: #CBD5E1;
+  background: #FFF9F5;
+  border-color: #D4A574;
 }
 
 .settings-select:focus, .settings-input:focus {
-  border-color: var(--monarch-purple);
+  border-color: var(--mean-orange);
 }
 
 .settings-group {
@@ -430,7 +430,7 @@ body.light-mode .settings-select, body.light-mode .settings-input {
   margin-top: -12px;
 }
 
-.settings-hint a { color: var(--monarch-purple-light); }
+.settings-hint a { color: var(--mean-orange-light); }
 
 .settings-footer {
   padding: 16px 24px;

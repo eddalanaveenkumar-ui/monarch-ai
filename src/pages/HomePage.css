@@ -30,7 +30,7 @@
 .hero-orb-1 {
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.3), transparent);
+  background: radial-gradient(circle, rgba(232, 115, 42, 0.3), transparent);
   top: -10%;
   left: -10%;
 }
@@ -38,7 +38,7 @@
 .hero-orb-2 {
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.2), transparent);
+  background: radial-gradient(circle, rgba(245, 183, 49, 0.2), transparent);
   top: 20%;
   right: -8%;
   animation-delay: -3s;
@@ -47,7 +47,7 @@
 .hero-orb-3 {
   width: 350px;
   height: 350px;
-  background: radial-gradient(circle, rgba(236, 72, 153, 0.2), transparent);
+  background: radial-gradient(circle, rgba(139, 58, 26, 0.25), transparent);
   bottom: -5%;
   left: 30%;
   animation-delay: -5s;
@@ -57,8 +57,8 @@
   position: absolute;
   inset: 0;
   background-image: 
-    linear-gradient(rgba(168, 85, 247, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(168, 85, 247, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(232, 115, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 115, 42, 0.03) 1px, transparent 1px);
   background-size: 60px 60px;
   mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
 }
@@ -85,7 +85,7 @@
 .badge-dot {
   width: 8px;
   height: 8px;
-  background: var(--monarch-gold);
+  background: var(--mean-gold);
   border-radius: 50%;
   animation: pulse-glow 2s infinite;
 }
@@ -101,7 +101,7 @@
 
 .blinking-cursor {
   font-weight: 200;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
   animation: blink 1s step-end infinite;
 }
 
@@ -168,7 +168,7 @@
 
 .code-window {
   overflow: hidden;
-  box-shadow: var(--shadow-lg), var(--shadow-glow-purple);
+  box-shadow: var(--shadow-lg), var(--shadow-glow-orange);
 }
 
 .code-header {
@@ -226,7 +226,7 @@
   display: inline-block;
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--monarch-gold-light);
+  color: var(--mean-gold-light);
   margin-bottom: 12px;
   letter-spacing: 0.04em;
 }
@@ -428,7 +428,7 @@
 }
 
 .check {
-  color: var(--monarch-gold);
+  color: var(--mean-gold);
   font-weight: 700;
 }
 
@@ -458,7 +458,7 @@
 }
 
 .user-avatar {
-  background: var(--monarch-purple);
+  background: var(--mean-orange);
   color: white;
 }
 
@@ -494,7 +494,7 @@
   font-family: var(--font-mono);
   font-size: 0.82rem;
   line-height: 1.7;
-  color: var(--monarch-purple-light);
+  color: var(--mean-orange-light);
   white-space: pre;
 }
 
@@ -518,7 +518,7 @@
 }
 
 .testimonial-stars {
-  color: var(--monarch-gold);
+  color: var(--mean-gold);
   font-size: 1rem;
   margin-bottom: 14px;
   letter-spacing: 2px;
